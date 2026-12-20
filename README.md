@@ -1,0 +1,1 @@
+This is a collection of practice and review excercises for coding with Python. Following along in the book 'Python Crash Course' by Eric Matthes, the Try-it-Yourself excercises are in Jupyter and the part 2 projects will be in their own files/folders.
